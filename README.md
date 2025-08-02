@@ -15,6 +15,9 @@ An AI-powered health assistant built using **IBM Watsonx Agent Lab (Free Tier)**
 
 > This project runs inside IBM Watsonx Agent Lab (Free Lite tier).  
 > You can test the agent in the “Try it out” tab after following the setup below.
+>  Open IBM Watsonx Agent Lab
+>  Use the code & schemas from this repo to build your own AI Health Assistant
+> Or run it locally with Python + Flask
 
 ---
 
